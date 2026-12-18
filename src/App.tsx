@@ -453,7 +453,7 @@ function Navbar() {
 }
 
 const TOTAL_PROJECTS_COUNT = 15;
-const TOTAL_CERTS_COUNT = 9;
+const TOTAL_CERTS_COUNT = 11;
 
 // ─── SECTION 1: HERO ─────────────────────────────────────────────────────────
 function Hero() {
@@ -2164,6 +2164,15 @@ function Internships() {
       status: "completed",
     },
     {
+      role: "Software Engineer Intern",
+      org: "SmartBridge Educational Services Pvt. Ltd.",
+      duration: "Jun – Aug 2026",
+      domain: "Enterprise Cloud · ITSM",
+      desc: "Completed hands-on software development on an enterprise cloud platform with practical exposure to IT Service Management (ITSM), covering platform administration, application and workflow configuration, scripting, integrations, and a capstone project.",
+      link: "https://drive.google.com/file/d/11mQRYZRxJEFgjTtUju2VYaZGhJDxDEv6/view?usp=drivesdk",
+      status: "completed",
+    },
+    {
       role: "Web Development Intern",
       org: "ExcelR EdTech Pvt. Ltd.",
       duration: "May – Jun 2026",
@@ -2246,10 +2255,12 @@ function Certifications() {
   const certs = [
     { title: "ServiceNow Certified System Administrator (CSA)", issuer: "ServiceNow", context: "IT service management, platform administration, and workflow automation on ServiceNow", link: "https://drive.google.com/file/d/1WEHhVVenCXpiAC6xEzwTE1VuBln_AqBx/view?usp=drive_link" },
     { title: "ServiceNow Certified Application Developer (CAD)", issuer: "ServiceNow", context: "Designing, configuring, and extending custom business applications and automated workflows on ServiceNow", link: "https://drive.google.com/file/d/1-2ihvIxDorssfDgUfMUholDZqoLX1Vii/view?usp=drivesdk" },
+    { title: "LastMile Program — ServiceNow Administrator & Developer Skills", issuer: "SmartBridge · Nov 2026", context: "Applied ServiceNow administration, application development, workflows, scripting, integration, and capstone project", link: "https://drive.google.com/file/d/156llHfn6cb8zPrSeLa3uC8tb67sQB05V/view?usp=drivesdk" },
     { title: "Anthropic Claude Code 101", issuer: "Anthropic", context: "Agentic AI coding workflows using Claude — prompting, tool use, and AI-assisted development", link: "https://drive.google.com/file/d/1fUGmqXgAOABaZFxMyiPweJoUW5MKC-TK/view?usp=drive_link" },
     { title: "Oracle Cloud Infrastructure 2025 — Generative AI Professional", issuer: "Oracle",                       context: "Generative AI concepts on OCI, including LLM deployment and prompt engineering",         link: "https://drive.google.com/file/d/1qia5AoUM-pv4qo5EA0dQSA6vbplE2tFX/view?usp=drive_link" },
     { title: "Oracle Cloud Infrastructure 2025 — Data Science Professional",  issuer: "Oracle",                       context: "End-to-end ML workflows, model training and deployment on Oracle Cloud",                  link: "https://drive.google.com/file/d/16ZGyz2jxNro18AMPcClBQ22DvL-zEibz/view?usp=drive_link" },
     { title: "Salesforce Certified Agentforce Specialist",                     issuer: "Salesforce",                   context: "Building and deploying AI agents using the Salesforce Agentforce platform",               link: "https://drive.google.com/file/d/17B8oytLYP3DTz8k4NRjKkasY3MyyqBGK/view?usp=drive_link" },
+    { title: "TalentNext — Database Solutions Expert",                         issuer: "Wipro · Jul–Oct 2026",         context: "Digital Skills Readiness Program tech-skill course completion in database solutions",     link: "https://drive.google.com/file/d/1ULgvIoUT-xZQQeX3sDnBWKI-sg1O2fFJ/view?usp=drivesdk" },
     { title: "NPTEL Elite — Entrepreneurship (71%)",                           issuer: "IIT Madras · Jul–Oct 2025",    context: "Business models, startup strategy and entrepreneurial thinking",                         link: "https://drive.google.com/file/d/1OskXqM7rZCD0cNIrMtn7V0LkzkkHzXS0/view?usp=drive_link" },
     { title: "NPTEL Elite — Introduction to Internet of Things (67%)",         issuer: "IIT Kharagpur · Jan–Apr 2025", context: "IoT architecture, sensors, embedded systems and communication protocols",                link: "https://drive.google.com/file/d/1_iVlgNEslW16wP4gYH5yLlVrXYXSKrKI/view?usp=drive_link" },
     { title: "MATLAB Onramp",                                                  issuer: "MathWorks · May 2026",         context: "Interactive course covering MATLAB essentials, data analysis, and mathematical computing workflows", link: "" },
